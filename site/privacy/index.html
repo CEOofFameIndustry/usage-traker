@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Privacy policy — Usage traker</title>
+<meta name="description" content="Usage traker privacy policy: what is stored on your phone, where the app connects, and what the companion program sends.">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="alternate" hreflang="en" href="/privacy/">
+<link rel="alternate" hreflang="uk" href="/uk/privacy/">
+<meta property="og:title" content="Privacy policy — Usage traker">
+<meta property="og:description" content="Usage traker privacy policy: what is stored on your phone, where the app connects, and what the companion program sends.">
+<meta property="og:image" content="/assets/feature.png">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="top"><div class="bar">
+<a class="brand" href="/"><img src="/assets/icon.png" alt="" width="34" height="34">Usage traker</a>
+<nav><a href="/">Home</a><a href="/docs/">Docs</a><a href="/privacy/" class=on>Privacy</a><a class="lang" href="/uk/privacy/">UK</a></nav>
+</div></header>
+<main>
+
+<h1 class="page">Privacy policy</h1>
+<p class="muted">Usage Traker for Android and its PC companion program · Effective 19 November 2026</p>
+
+<p>Usage Traker shows the usage limits of your Claude, ChatGPT/Codex and Gemini/Antigravity accounts. It is built so that
+your data stays with you: <b>the developer runs no servers, has no user accounts and receives none of your data</b>,
+except what you choose to send in an email.</p>
+
+<h2>What the app stores on your phone</h2>
+<ul>
+  <li>Sign-in data for the accounts you connect (access and refresh tokens, or a claude.ai session cookie), the account e-mail
+      or name the provider returns, and the block names you choose.</li>
+  <li>The limits read from the providers, your usage history (percent used per day, up to 60 days), your settings, and a
+      local log of sign-ins and limit events (with the phone model and Android version a sign-in was made from).</li>
+  <li>For paired computers: the pairing key and the latest token summary each computer sent.</li>
+</ul>
+<p>All of this is kept in the app’s private storage, encrypted with a key held in the Android Keystore. It is excluded from
+Android cloud backup and from device-to-device transfer, so it never leaves the phone that way.</p>
+
+<h2>Where the app connects</h2>
+<p>The app talks directly to the services you connect, using your own sign-in, only to sign you in and to read your limits
+and subscription plan. No one else is involved, and the providers’ own privacy policies apply:</p>
+<ul>
+  <li>Anthropic (claude.ai, console.anthropic.com, platform.claude.com, api.anthropic.com) —
+      <a href="https://www.anthropic.com/legal/privacy">privacy policy</a></li>
+  <li>OpenAI (auth.openai.com, chatgpt.com, api.openai.com) — <a href="https://openai.com/policies/privacy-policy">privacy policy</a></li>
+  <li>Google (accounts.google.com, oauth2.googleapis.com, www.googleapis.com, cloudcode-pa.googleapis.com) —
+      <a href="https://policies.google.com/privacy">privacy policy</a></li>
+</ul>
+
+<h2>Pairing with a computer (optional)</h2>
+<p>The PC companion program reads the local logs of Claude Code, Codex and Gemini CLI on your computer and sends a small
+summary to your phone: token counts per day and per model, how many minutes the agents were actively working each day, model names, the computer’s name, and Antigravity quota
+percentages if that app is open. <b>It never sends prompts, code, file names or file contents.</b></p>
+<p>The summary is encrypted on the computer with AES-256-GCM using a random key that only the computer and your phone have
+(it is passed once through the QR code). It travels through the public relay <a href="https://ntfy.sh">ntfy.sh</a>, which
+only sees encrypted data, a random channel name, the time and size of messages and the IP addresses of the computer and
+phone; it keeps messages for about 12 hours (<a href="https://docs.ntfy.sh/privacy/">ntfy privacy policy</a>).</p>
+
+<h2>Google Play services</h2>
+<ul>
+  <li><b>QR code scanning</b> uses the Google code scanner from Google Play services. The camera image is processed by Google
+      on the device; the app gets only the scanned text.</li>
+  <li><b>Tips</b> (“Support the author”) are optional one-time purchases handled by Google Play. Google processes the payment
+      under its own terms; the developer never sees your card or payment details.</li>
+</ul>
+
+<h2>Problem reports</h2>
+<p>“Report a problem” opens an e-mail in your mail app, addressed to the developer. It adds the app version, Android
+version, phone model, app language, which kinds of accounts are connected and their current error messages — no names,
+e-mail addresses or tokens. You can read and change everything before sending, and nothing is sent unless you send it.
+The developer uses these e-mails only to answer you and fix problems, and deletes them when they are no longer needed.</p>
+
+<h2>What the app does not do</h2>
+<ul>
+  <li>No ads, no analytics, no tracking, no crash-reporting services.</li>
+  <li>Your data is not sold, shared or used for any purpose other than showing your limits to you.</li>
+</ul>
+
+<h2>Permissions</h2>
+<ul>
+  <li><b>Internet</b> — to reach the services above.</li>
+  <li><b>Notifications</b> — to tell you when a limit resets or runs out (you can turn this off).</li>
+  <li><b>Alarms &amp; reminders</b> (if you allow it) — so reset notifications arrive on time.</li>
+  <li><b>Start at boot</b> — to schedule those notifications again after the phone restarts.</li>
+</ul>
+
+<h2>Deleting your data</h2>
+<p>Delete a block to remove its sign-in, or disconnect a computer to remove its key and data. Uninstalling the app or clearing
+its data removes everything. On the computer, <code>./usagetraker-sync --reset</code> (Linux) or <code>usagetraker-sync.exe --reset</code> (Windows) deletes the pairing key.
+Signing out on the provider’s website also revokes the app’s access there. Since the developer holds none of your data,
+there is nothing to delete on the developer’s side, except e-mails you sent.</p>
+
+<h2>Children</h2>
+<p>The app is not directed at children under 13 and does not knowingly collect their data.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be published at the same address and in the app, with a new effective date.</p>
+
+<h2>Contact</h2>
+<p>The developer of Usage Traker: <a href="mailto:2secondary2surfaced@protonmail.com">2secondary2surfaced@protonmail.com</a></p>
+
+</main>
+<footer>Usage traker is an independent app, not affiliated with Anthropic, OpenAI or Google. Claude, ChatGPT, Codex, Gemini and Antigravity are trademarks of their owners.<br>© 2026</footer>
+</body>
+</html>

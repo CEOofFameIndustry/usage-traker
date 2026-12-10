@@ -1,0 +1,23 @@
+<!-- App mark: chunky outlined "f" centred, with a small orange/white speedometer badge.
+     Scaled to 62 % so launcher masks never clip the badge. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group android:scaleX="0.62" android:scaleY="0.62" android:pivotX="54" android:pivotY="54">
+        <path android:pathData="M50.25,81.4 L50.25,47.4 C50.25,34.4 58.25,28.4 70.25,30.4" android:strokeColor="#FF151515" android:strokeWidth="27" android:strokeLineCap="round" android:strokeLineJoin="round" />
+        <path android:pathData="M36.25,54.4 L64.25,54.4" android:strokeColor="#FF151515" android:strokeWidth="25" android:strokeLineCap="round" />
+        <path android:pathData="M50.25,81.4 L50.25,47.4 C50.25,34.4 58.25,28.4 70.25,30.4" android:strokeColor="#FFF7F7F7" android:strokeWidth="17" android:strokeLineCap="round" android:strokeLineJoin="round" />
+        <path android:pathData="M36.25,54.4 L64.25,54.4" android:strokeColor="#FFF7F7F7" android:strokeWidth="15" android:strokeLineCap="round" />
+        <!-- badge: speedometer — white dial, multicolour scale ticks (green to red), black needle -->
+        <path android:pathData="M20.0,33 a13.5,13.5 0 1,0 27.0,0 a13.5,13.5 0 1,0 -27.0,0" android:fillColor="#FFF7F7F7" />
+        <path android:pathData="M25.23,33.59 A8.8,8.8 0 0 1 27.30,30.35" android:strokeColor="#FF2FD08A" android:strokeWidth="3.8" />
+        <path android:pathData="M28.87,29.12 A8.8,8.8 0 0 1 32.50,27.86" android:strokeColor="#FFFFC83D" android:strokeWidth="3.8" />
+        <path android:pathData="M34.50,27.86 A8.8,8.8 0 0 1 38.13,29.12" android:strokeColor="#FFFF8A3D" android:strokeWidth="3.8" />
+        <path android:pathData="M39.70,30.35 A8.8,8.8 0 0 1 41.77,33.59" android:strokeColor="#FFE5484D" android:strokeWidth="3.8" />
+        <path android:pathData="M33.5,36.6 L37.18,29.05" android:strokeColor="#FF151515" android:strokeWidth="3.2" android:strokeLineCap="round" />
+        <path android:pathData="M30.6,36.6 a2.9,2.9 0 1,0 5.8,0 a2.9,2.9 0 1,0 -5.8,0" android:fillColor="#FF151515" />
+        <path android:pathData="M20.0,33 a13.5,13.5 0 1,0 27.0,0 a13.5,13.5 0 1,0 -27.0,0" android:strokeColor="#FF151515" android:strokeWidth="3.6" />
+    </group>
+</vector>

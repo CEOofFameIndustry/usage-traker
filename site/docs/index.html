@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Documentation — Usage traker</title>
+<meta name="description" content="How to connect accounts, read limits, set up notifications and the companion program.">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="alternate" hreflang="en" href="/docs/">
+<link rel="alternate" hreflang="uk" href="/uk/docs/">
+<meta property="og:title" content="Documentation — Usage traker">
+<meta property="og:description" content="How to connect accounts, read limits, set up notifications and the companion program.">
+<meta property="og:image" content="/assets/feature.png">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="top"><div class="bar">
+<a class="brand" href="/"><img src="/assets/icon.png" alt="" width="34" height="34">Usage traker</a>
+<nav><a href="/">Home</a><a href="/docs/" class=on>Docs</a><a href="/privacy/">Privacy</a><a class="lang" href="/uk/docs/">UK</a></nav>
+</div></header>
+<main>
+<h1 class="page">Documentation</h1>
+<p class="muted">Everything you need to set up and use Usage traker.</p>
+<div class="toc"><b>On this page:</b><br>
+<a href="#start">Quick start</a><a href="#services">Services</a><a href="#limits">Understanding limits</a><a href="#notifications">Notifications</a><a href="#looks">Look &amp; feel</a><a href="#companion">Companion program</a><a href="#stats">Tokens &amp; time</a><a href="#trouble">Troubleshooting</a></div>
+
+<h2 id="start">Quick start</h2>
+<ol>
+<li>Tap the round <b>+</b> button on the <b>Limits</b> screen and choose Claude, ChatGPT or Gemini. Where a service splits chat and agent limits (ChatGPT/Codex, Gemini/Gemini CLI/Antigravity) you then choose which one.</li>
+<li>Give the block a name if you like and sign in. Your limits appear as soon as the sign-in finishes.</li>
+<li>Pull the list down to refresh. Touch and hold a block to drag it to another place.</li>
+<li>Use the <b>⋮</b> menu on a block to rename it, turn reset notifications on or off, refresh or delete it. The small arrow at the bottom right of a block shows your plan and subscription date.</li>
+</ol>
+
+<h2 id="services">Services</h2>
+<table>
+<tr><th>Block</th><th>What you see</th><th>Sign-in</th></tr>
+<tr><td><b>Claude</b></td><td>5-hour and weekly limits (and weekly Opus/Sonnet limits where your plan has them). Chat and Claude Code share one limit.</td><td>Via the browser (copy the code the page shows back into the app), or by signing in to claude.ai inside the app (e-mail). The second way also lets the app read your subscription date.</td></tr>
+<tr><td><b>ChatGPT</b> (chat)</td><td>Per-feature counters such as Deep research or image generation, as “left of the most seen”. ChatGPT chat has no 5-hour or weekly meter.</td><td>OpenAI sign-in in your browser (Google, Apple or e-mail).</td></tr>
+<tr><td><b>Codex</b> (agent)</td><td>5-hour and weekly limits.</td><td>Same OpenAI sign-in as the Codex CLI.</td></tr>
+<tr><td><b>Gemini</b> (chat)</td><td>Your plan only. Google does not share the limits of the Gemini chat app.</td><td>Google sign-in.</td></tr>
+<tr><td><b>Gemini CLI</b> (agent)</td><td>Per-model quotas from Gemini Code Assist.</td><td>Google sign-in. The account needs Gemini Code Assist / Gemini CLI access.</td></tr>
+<tr><td><b>Antigravity</b> (agent)</td><td>5-hour and weekly limits for Gemini models and for Claude/GPT models, read from the Antigravity desktop app on your computer.</td><td>No separate sign-in — pair your computer (see <a href="#companion">Companion program</a>) and keep the Antigravity app open. Currently Linux only.</td></tr>
+</table>
+<div class="note">Usage traker is not affiliated with Anthropic, OpenAI or Google. These services have no official API for subscription limits, so the app uses the same requests their own apps use. They can change without notice.</div>
+
+<h2 id="limits">Understanding limits</h2>
+<ul>
+<li><b>5-hour limit</b> — a rolling window that starts when you begin using the service. The app shows the percent used and the time until it resets.</li>
+<li><b>Weekly limit</b> — a separate, longer limit. When it is used up, the 5-hour limit does not help you until the weekly one resets.</li>
+<li><b>Colours</b> — a block is shown in its AI’s colour. From 80% the number turns amber, at 100% the block turns red.</li>
+<li><b>Refreshing</b> — the app refreshes in the background every 15, 30 or 60 minutes (Settings), when you open it, and when you pull the list down. Each account is asked at most once every 30 seconds. If a service answers “too many requests”, the app waits and shows when it will try again.</li>
+</ul>
+
+<h2 id="notifications">Notifications</h2>
+<p>Settings → Notifications.</p>
+<ul>
+<li><b>Notifications</b> — the master switch for all notifications.</li>
+<li><b>Resets of all limits</b> — on: every block notifies you. Off: only the blocks you ticked in their ⋮ menu.</li>
+<li><b>Only after exhaustion</b> — notify about a reset only if the limit had been used up completely.</li>
+<li><b>When a limit runs out</b> — an extra notification the moment a limit reaches 100%.</li>
+<li>No “5-hour limit is back” notification is sent while your weekly limit is still used up.</li>
+<li>The notification title names the AI, for example “Claude · Work”.</li>
+<li>For notifications on the exact second, allow <b>Alarms &amp; reminders</b> for the app (Android asks you, and Settings shows a shortcut).</li>
+</ul>
+
+<h2 id="looks">Look &amp; feel</h2>
+<ul>
+<li><b>Limit style</b> — bar, ring or reservoir (a tank that fills with waves). Settings → Limit display.</li>
+<li><b>Theme</b> — system, dark or light, plus your own accent colour and your own colour for each AI.</li>
+<li><b>Language</b> — English, Ukrainian, German, Spanish, French, Polish or Portuguese. On Android 13+ choose it in system settings → Apps → Usage traker → Language.</li>
+</ul>
+
+<h2 id="companion">Companion program (optional)</h2>
+<p>Your phone cannot see what happens on your computer. The companion program runs there, reads the local logs of Claude Code, Codex and Gemini CLI, and sends a small summary to your phone. It also lets the app show Antigravity limits.</p>
+<p><b>What it sends:</b> token counts per day and per model, active working time per day, model names, the computer’s name, and Antigravity limit percentages. <b>Never</b> prompts, code, file names or file contents. The summary is encrypted with AES-256-GCM using a key that only your computer and phone have (it travels once, inside the QR code) and goes through the public relay ntfy.sh, which only sees encrypted data. It uses about 14 MB of memory.</p>
+<h3>Linux</h3>
+<ol>
+<li>In the app: Settings → Tokens from computer → <b>Connect computer</b> → <b>Send for Linux</b>. Send the file to your computer (Telegram, e-mail, cloud drive…).</li>
+<li>In the folder with the file, run:
+<pre><code>chmod +x usagetraker-sync &amp;&amp; ./usagetraker-sync --install</code></pre></li>
+<li>A QR code appears in the terminal. In the app tap <b>Scan QR code</b> (or paste the <code>ut1:…</code> code printed below it).</li>
+</ol>
+<p>The program starts with your session as a systemd user service. Stop it with <code>systemctl --user disable --now usagetraker-sync.service</code>. Forget the pairing with <code>./usagetraker-sync --reset</code>.</p>
+<h3>Windows</h3>
+<ol>
+<li>In the app choose <b>Send for Windows</b> and send <code>usagetraker-sync.exe</code> to your computer.</li>
+<li>Open Windows Terminal or PowerShell in that folder and run:
+<pre><code>.\usagetraker-sync.exe --install</code></pre></li>
+<li>Scan the QR code. If it looks garbled, run <code>.\usagetraker-sync.exe --pair</code> and paste the <code>ut1:…</code> code into the app.</li>
+</ol>
+<p>It starts at login without a window. Windows SmartScreen may warn that the file is from an unknown publisher — the program is not code-signed yet. To stop it, end <code>usagetraker-sync.exe</code> in Task Manager and delete <code>usagetraker-sync.vbs</code> from <code>%APPDATA%\Microsoft\Windows\Start Menu\Programs\Startup</code>. Forget the pairing with <code>.\usagetraker-sync.exe --reset</code>.</p>
+<p>You can pair several computers. To remove one, tap the bin next to it in Settings.</p>
+<p>No Google Play services on your phone (for example GrapheneOS)? Scan the QR code with the phone’s camera app — it opens Usage traker and pairs — or paste the <code>ut1:…</code> code.</p>
+
+<h2 id="stats">Tokens &amp; time</h2>
+<p>Usage → <b>Tokens</b> and <b>Time</b> show today, the last 7 days, the last 30 days and a 14-day chart per agent. Tap a bar to see that day. Tokens are split into input, output and cache.</p>
+<p><b>How working time is counted:</b> from the moment you send a prompt until the agent’s answer (for Codex, from the start to the end of a task). A single step counts for at most 30 minutes, so time spent waiting for your approval or for an exhausted limit to reset is not counted as work. The figure is an estimate from timestamps in the logs; if two agents work at once their time adds up.</p>
+<p>Only agents on your computer are counted. Usage in the claude.ai or chatgpt.com web apps is not in any log.</p>
+
+<h2 id="trouble">Troubleshooting</h2>
+<table>
+<tr><th>You see</th><th>What to do</th></tr>
+<tr><td>“The service temporarily limited requests”</td><td>Wait — the app retries by itself and shows the time. Refreshing again only delays it.</td></tr>
+<tr><td>“Sign-in expired”</td><td>Delete the block and connect the account again.</td></tr>
+<tr><td>Gemini CLI: “no licence”</td><td>This Google account has no Gemini Code Assist / Gemini CLI access (often a Workspace or paid account without it). Use an account that has.</td></tr>
+<tr><td>Antigravity block is empty</td><td>Open the Antigravity desktop app with a project on the paired Linux computer, and check that the companion program is running.</td></tr>
+<tr><td>Reset notification arrives late</td><td>Allow <b>Alarms &amp; reminders</b> and exclude the app from battery optimisation.</td></tr>
+<tr><td>Tokens or Time are empty</td><td>Check that the companion program is running (<code>systemctl --user status usagetraker-sync.service</code> on Linux). The first sync can take a few minutes.</td></tr>
+</table>
+<p>Still stuck? Use <b>Settings → Report a problem</b> in the app — it opens an e-mail with technical details (no names, e-mail addresses or tokens) that you can read and edit before sending.</p>
+<p>See also the <a href="/privacy/">privacy policy</a>.</p>
+</main>
+<footer>Usage traker is an independent app, not affiliated with Anthropic, OpenAI or Google. Claude, ChatGPT, Codex, Gemini and Antigravity are trademarks of their owners.<br>© 2026</footer>
+</body>
+</html>

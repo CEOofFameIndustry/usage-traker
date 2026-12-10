@@ -1,0 +1,31 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Play upload key and its passwords: never commit
+keystore.properties
+*.jks
+*.keystore
+
+# Rust build output
+/companion-rs/target
+
+# Play release files (large, rebuildable)
+/release/*.aab
+/release/mapping.txt
+/release/play-screenshots.zip
+
+# Build-time secrets (Gemini OAuth client values)
+secrets.properties

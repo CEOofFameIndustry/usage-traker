@@ -1,0 +1,30 @@
+# R8 keep rules for Usage traker. Everything here exists because something is reached by
+# reflection or by name at runtime, which R8 cannot see.
+
+
+# WorkManager instantiates its Room database and our Workers reflectively (by class name).
+-keep class * extends androidx.room.RoomDatabase { <init>(); }
+-keep class androidx.work.impl.WorkDatabase_Impl { *; }
+-keep class * extends androidx.work.ListenableWorker {
+    <init>(android.content.Context, androidx.work.WorkerParameters);
+}
+-keep class androidx.work.impl.** { <init>(...); }
+
+# kotlinx.serialization: generated serializers are found via the companion's serializer().
+-keepattributes *Annotation*, InnerClasses, Signature, EnclosingMethod
+-keepclassmembers @kotlinx.serialization.Serializable class ** {
+    static ** Companion;
+    *** Companion;
+    kotlinx.serialization.KSerializer serializer(...);
+}
+-keep,includedescriptorclasses class com.fameindustry.usagetracker.**$$serializer { *; }
+-keepclassmembers class com.fameindustry.usagetracker.** {
+    *** Companion;
+}
+-keepclasseswithmembers class com.fameindustry.usagetracker.** {
+    kotlinx.serialization.KSerializer serializer(...);
+}
+# The persisted state model: keep field names stable (JSON keys come from the plugin, but be safe).
+-keep class com.fameindustry.usagetracker.data.** { *; }
+
+# Broadcast receivers / activity / application are kept via the manifest automatically.

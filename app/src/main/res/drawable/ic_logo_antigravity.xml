@@ -1,0 +1,26 @@
+<!-- Antigravity mark: arch with a rainbow crown fading into blue legs. Draw untinted. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path android:pathData="M3,19.2C5.6,17.2 6.7,13 7.8,9.2C8.9,5.4 10.2,3.5 12,3.5C13.8,3.5 15.1,5.4 16.2,9.2C17.3,13 18.4,17.2 21,19.2C21.6,19.7 21.2,20.5 20.4,20.4C18.4,20.2 16.9,18.7 15.6,16.4C14.6,14.6 13.6,12.4 12,12.4C10.4,12.4 9.4,14.6 8.4,16.4C7.1,18.7 5.6,20.2 3.6,20.4C2.8,20.5 2.4,19.7 3,19.2Z">
+        <aapt:attr name="android:fillColor">
+            <!-- Sweep starts at 3 o'clock and runs clockwise: right/legs blue, left green, top yellow-orange, upper right red. -->
+            <gradient
+                android:type="sweep"
+                android:centerX="12"
+                android:centerY="10.5">
+                <item android:offset="0" android:color="#FF8A6CE8" />
+                <item android:offset="0.1" android:color="#FF3F8CFF" />
+                <item android:offset="0.4" android:color="#FF3F8CFF" />
+                <item android:offset="0.52" android:color="#FF5DBB63" />
+                <item android:offset="0.64" android:color="#FFB8C93A" />
+                <item android:offset="0.74" android:color="#FFF5A623" />
+                <item android:offset="0.84" android:color="#FFF0533A" />
+                <item android:offset="1" android:color="#FF8A6CE8" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>
